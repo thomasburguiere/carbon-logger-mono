@@ -27,7 +27,7 @@ kotlin {
 
     sourceSets {
         commonMain.dependencies {
-            implementation("org.jetbrains.kotlinx:kotlinx-datetime:0.8.0-0.6.x-compat")
+            implementation("org.jetbrains.kotlinx:kotlinx-datetime:0.9.0-0.6.x-compat")
             // put your Multiplatform dependencies here
         }
         commonTest.dependencies {
